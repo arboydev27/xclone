@@ -1,6 +1,7 @@
 import Link from "next/link";
 import React from "react";
 import Image from "@/components/Image";
+import Feed from "@/components/Feed";
 
 const UserPage = () => {
   return (
@@ -81,6 +82,9 @@ const UserPage = () => {
           </div>
         </div>
       </div>
+
+      {/* FEED */}
+      <Feed />
     </div>
   );
 };
