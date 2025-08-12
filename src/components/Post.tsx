@@ -86,7 +86,7 @@ const Post = async () => {
               className={`${
                 fileDetails.customMetadata?.sensitive ? "blur-lg" : ""
               }`}
-              tr={true}
+              // tr={true} // Removed this for now
             />
           ) : (
             <Video
